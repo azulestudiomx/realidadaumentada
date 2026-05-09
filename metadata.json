@@ -1,0 +1,12 @@
+{
+  "name": "Campeche AR - Horizonte Institucional",
+  "description": "Plataforma de Realidad Aumentada Web con IA generativa para el Informe de Gobierno del Estado de Campeche.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AR",
+    "Generative AI",
+    "3D Rendering"
+  ]
+}
